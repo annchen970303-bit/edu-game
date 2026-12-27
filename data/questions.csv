@@ -1,0 +1,20 @@
+題號,關卡,題型,題目,選項,答案,難度,提示角色說的話
+1,關卡1：深夜教室,選擇題,教室黑板寫著「Don't look ______!」空格應填？,A. back | B. up | C. in | D. off,A,易,想想「回頭看」的英文片語。
+2,關卡1：深夜教室,選擇題,「The door is ______ now.」表示門現在是鎖住的。,A. open | B. locked | C. clean | D. quiet,B,易,把動詞加上過去分詞字尾，變成形容詞。
+3,關卡1：深夜教室,選擇題,「You must ______ silent in the library.」,A. keep | B. keeps | C. keeping | D. kept,A,易,情態助動詞後面要接動詞原形。
+4,關卡2：二樓走廊,句子重組,請排成「你必須安靜地移動」,quietly / You / must / move,You must move quietly,中,句型順序：主詞（You）→ 助動詞（must）→ 動詞原形（move）→ 副詞。
+5,關卡2：二樓走廊,句子重組,請排成「把燈關掉」,the / Turn / light / off,Turn off the light,中,片語「關掉」是 Turn off，後面再接受詞 the light。
+6,關卡2：二樓走廊,句子重組,請排成「她昨天在這裡」,here / yesterday / She / was,She was here yesterday,中,yesterday（昨天）放句尾，動詞要用過去式 was。
+7,關卡2：二樓走廊,句子重組,請排成「不要製造噪音」,noise / Do / make / not,Do not make noise,中,否定祈使句開頭用 Do not，後面接受詞片語 make noise。
+8,關卡3：川堂警衛室,是非題,「Keep the gate locked after 10 PM.」這句英文的文法是否正確？,正確（True） | 有錯誤（False）,T,中,keep + 受詞 + 過去分詞形容詞（locked）是正確用法。
+9,關卡3：川堂警衛室,是非題,「You must shows your student ID.」這句英文的文法是否正確？,正確（True） | 有錯誤（False）,F,中,情態助動詞 must 後面要接動詞原形 show。
+10,關卡3：川堂警衛室,是非題,「Neither the key nor the card can override this alone.」這句英文的連接詞用法是否正確？,正確（True） | 有錯誤（False）,T,難,neither ... nor ... 是正確的成對否定連接詞。
+11,禁閉小房間（關卡1）,中翻英拼字,安靜的,（無選項，直接輸入英文）,quiet,易,開頭字母是 q，共 5 個字母。
+12,禁閉小房間（關卡1）,中翻英拼字,窗戶,（無選項，直接輸入英文）,window,易,開頭字母是 w，共 6 個字母。
+13,禁閉小房間（關卡1）,中翻英拼字,影子,（無選項，直接輸入英文）,shadow,中,開頭字母是 s，共 6 個字母。
+14,禁閉小房間（關卡2）,中翻英拼字,樓梯,（無選項，直接輸入英文）,stairs,易,開頭字母是 s，共 6 個字母。
+15,禁閉小房間（關卡2）,中翻英拼字,走廊,（無選項，直接輸入英文）,hallway,中,開頭字母是 h，共 7 個字母。
+16,禁閉小房間（關卡2）,中翻英拼字,手電筒,（無選項，直接輸入英文）,flashlight,難,開頭字母是 f，共 10 個字母。
+17,禁閉小房間（關卡3）,中翻英拼字,鑰匙,（無選項，直接輸入英文）,key,易,開頭字母是 k，共 3 個字母。
+18,禁閉小房間（關卡3）,中翻英拼字,警報,（無選項，直接輸入英文）,alarm,中,開頭字母是 a，共 5 個字母。
+19,禁閉小房間（關卡3）,中翻英拼字,危險,（無選項，直接輸入英文）,danger,中,開頭字母是 d，共 6 個字母。
